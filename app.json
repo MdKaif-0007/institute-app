@@ -34,6 +34,17 @@
           "color": "#1E3A8A"
         }
       ]
-    ]
+    ],
+    "extra": {
+      "router": {
+        "asyncRoutes": {
+          "web": true
+        }
+      },
+      "eas": {
+        "projectId": "39240a0c-07de-4aea-bfb2-5f9c764640dc"
+      }
+    },
+    "owner": "md-kaif"
   }
 }
